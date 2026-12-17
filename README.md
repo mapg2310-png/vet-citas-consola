@@ -92,3 +92,17 @@ Es una versión pequeña, en Java y sin Firebase, de la idea de
 
 \[vetcare-manager](https://github.com/mapg2310-png/vetcare-manager).
 
+
+
+\## Qué he aprendido
+
+
+
+\- Clases, objetos y colecciones en Java
+
+\- Lectura y escritura de archivos
+
+\- Control de versiones con Git y GitHub (commits pequeños y push)
+
+\- Uso de `.gitignore` para no subir archivos innecesarios
+
