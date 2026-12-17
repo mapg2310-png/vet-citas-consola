@@ -4,14 +4,15 @@ public class Main {
     public static void main(String[] args) {
         GestorCitas gestor = new GestorCitas();
         Scanner sc = new Scanner(System.in);
+        gestor.cargar();
         int opcion;
 
         do {
             System.out.println("\n--- CLINICA VETERINARIA ---");
-            System.out.println("1. Anadir cita");
+            System.out.println("1. Anadir cita");gestor.guardar();
             System.out.println("2. Ver todas las citas");
             System.out.println("3. Buscar cita por mascota");
-            System.out.println("4. Cancelar cita");
+            System.out.println("4. Cancelar cita");gestor.guardar();
             System.out.println("0. Salir");
             System.out.print("Elige una opcion: ");
 
